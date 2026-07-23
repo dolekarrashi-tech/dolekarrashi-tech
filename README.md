@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there! 👋 I'm Rashi Dolekar
 
-<!--
-**dolekarrashi-tech/dolekarrashi-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI/ML) Student
 
-Here are some ideas to get you started:
+I'm passionate about learning software development, AI/ML, and building projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+- Python
+- JavaScript
+- React
+- Node.js
+- SQL
+- Git & GitHub
+
+## 🛠️ Tech Stack
+- Python
+- C
+- HTML
+- CSS
+- JavaScript
+- React
+- SQL
+
+## 📌 Goals for 2026
+- Build 15+ quality projects
+- Learn Full Stack Development
+- Master DSA
+- Contribute to Open Source
+- Land a Software Engineering Internship
+
+## 📫 Connect With Me
+
+- LinkedIn:(https://www.linkedin.com/in/rashi-dolekar-190a20378/)
+- Email: (dolekarrashi@gmail.com)
+
+⭐ Thanks for visiting my profile!
