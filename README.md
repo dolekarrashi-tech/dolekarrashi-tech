@@ -14,9 +14,9 @@ I enjoy turning ideas into useful digital products. I'm strengthening my foundat
 | Project | What it does | Built with |
 |---|---|---|
 | **[HireSense](https://github.com/dolekarrashi-tech/hiresense)** · [Live demo](https://hiresense-wflb.onrender.com) | Resume and job-description matcher with skill insights and optional AI coaching. | React, Vite, Node.js, Express |
-| **[ClientFlow](https://github.com/dolekarrashi-tech/clientflow)** | Freelancer dashboard for leads, projects and payment tracking. | HTML, CSS, JavaScript |
-| **[StudyOS](https://github.com/dolekarrashi-tech/studyos)** | Student productivity dashboard with planner, focus timer, notes and progress tracking. | HTML, CSS, JavaScript |
-| **[Catpucchino](https://github.com/dolekarrashi-tech/cat-cafe-website)** | Responsive cat-café website concept with menu filters and a demo reservation flow. | HTML, CSS, JavaScript |
+| **[ClientFlow](https://github.com/dolekarrashi-tech/clientflow)** · [Live demo](https://dolekarrashi-tech.github.io/clientflow/) | Freelancer dashboard for leads, projects and payment tracking. | HTML, CSS, JavaScript |
+| **[StudyOS](https://github.com/dolekarrashi-tech/studyos)** · [Live demo](https://dolekarrashi-tech.github.io/studyos/) | Student productivity dashboard with planner, focus timer, notes and progress tracking. | HTML, CSS, JavaScript |
+| **[Catpucchino](https://github.com/dolekarrashi-tech/cat-cafe-website)** · [Live demo](https://dolekarrashi-tech.github.io/cat-cafe-website/) | Responsive cat-café website concept with menu filters and a demo reservation flow. | HTML, CSS, JavaScript |
 
 > These are portfolio projects and learning builds. HireSense's optional Gemini-powered feedback requires an API key; its built-in demo analysis works without one.
 
