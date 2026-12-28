@@ -1,27 +1,36 @@
 # Hi, I'm Rashi Dolekar 👋
 
-🎓 **B.Tech Computer Science Engineering student | AI & ML**
+**B.Tech Computer Science Engineering student · Artificial Intelligence & Machine Learning**
 
-I'm building my foundations in software development and artificial intelligence through hands-on projects. I enjoy turning ideas into practical, user-friendly applications and documenting what I learn along the way.
+I’m learning by building: strengthening my programming fundamentals, creating practical web projects and exploring how AI can solve useful problems.
 
-## About me
-- 🌱 Strengthening my skills in **JavaScript, React, Python, C, and problem-solving**
-- 🔭 Exploring **full-stack development** and **AI/ML**
-- 🧩 Interested in building useful web applications and AI-powered tools
-- 🎯 2027 focus: strengthen fundamentals, ship well-documented projects, contribute to open source, and prepare for software engineering internships
+## A little about me
 
-## Tech
-**Comfortable working with:** HTML · CSS · JavaScript · React · Python (foundations) · C
+- 🌱 Building stronger foundations in JavaScript, React, Python, C and problem-solving
+- 💻 Exploring frontend development, backend fundamentals and AI/ML
+- 🧠 Interested in practical software projects and AI-powered applications
+- 🎯 2027 focus: ship complete projects, improve data structures and algorithms, learn backend development and prepare for internships
 
-**Currently learning:** Node.js · backend development · SQL · data structures and algorithms
+## Tech stack
+
+**Web:** HTML · CSS · JavaScript · React
+
+**Programming:** Python · C
+
+**Exploring:** Node.js · SQL · backend development · Git and GitHub
 
 ## Featured project
-- 🐱 [Cat Café Website](https://github.com/dolekarrashi-tech/cat-cafe-website) — an early web-development project and practice repository.
 
-## Connect
+### 🐾 Catpucchino — Cat Café Website
+A responsive café website concept built with HTML, CSS and vanilla JavaScript. Includes a mobile navigation menu, filterable menu cards and a clearly labelled demo reservation form.
+
+[View the repository](https://github.com/dolekarrashi-tech/cat-cafe-website)
+
+## Find me online
+
 - [LinkedIn](https://www.linkedin.com/in/rashi-dolekar-190a20378/)
 - [GitHub](https://github.com/dolekarrashi-tech)
-- [Email](mailto:dolekarrashi@gmail.com)
 
 ---
-*Learning by building, improving one project at a time.*
+
+*Curious by default. Learning by building. Improving one commit at a time.*
